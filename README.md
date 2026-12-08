@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://raphael.code9ti.com.br/" target="_blank"><img src="https://img.shields.io/badge/Portf%C3%B3lio-6633cc?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://raphael.code9ti.com.br/" target="_blank"><img src="https://img.shields.io/badge/Portf%C3%B3lio-7C3AED?style=for-the-badge" alt="Portfólio"/></a>
   <a href="https://www.linkedin.com/in/raphaelbsouza/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:raphaelstc@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <img src="https://komarev.com/ghpvc/?username=raphaelbsouza&style=for-the-badge&color=6633cc&label=VISITAS" alt="Visitas"/>
@@ -87,7 +87,11 @@ class RaphaelSouza:
 ## 📈 Contribuições
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=raphaelbsouza&bg_color=0d1117&color=a78bfa&line=6633cc&point=ffffff&area=true&area_color=6633cc&hide_border=true&custom_title=Atividade%20recente" alt="Gráfico de contribuições"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raphaelbsouza/raphaelbsouza/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raphaelbsouza/raphaelbsouza/output/github-snake.svg"/>
+    <img width="100%" alt="Cobrinha das contribuições" src="https://raw.githubusercontent.com/raphaelbsouza/raphaelbsouza/output/github-snake-dark.svg"/>
+  </picture>
 </p>
 
 <!-- Rodapé -->
