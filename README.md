@@ -48,39 +48,44 @@ class RaphaelSouza:
 
 <br/>
 
-## 🚀 Projetos em destaque
+## Projetos
 
+<div align="center">
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>📘 <a href="https://github.com/raphaelbsouza/manual-executiva-torus">manual-executiva-torus</a></h3>
-      <p>Manual interativo feito em HTML, CSS e JavaScript.</p>
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+    <td align="center" width="50%">
+      <br/>
+      <a href="https://github.com/raphaelbsouza/manual-executiva-torus"><b>manual-executiva-torus</b></a>
+      <p>Manual em formato de página web.</p>
+      <sub>HTML · CSS · JavaScript</sub>
+      <br/><br/>
     </td>
-    <td width="50%" valign="top">
-      <h3>🧩 <a href="https://github.com/raphaelbsouza/Desafio--TeamSoft">Desafio--TeamSoft</a></h3>
-      <p>Desafio técnico proposto pela TeamSoft.</p>
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+    <td align="center" width="50%">
+      <br/>
+      <a href="https://github.com/raphaelbsouza/Desafio--TeamSoft"><b>Desafio--TeamSoft</b></a>
+      <p>Desafio técnico da TeamSoft.</p>
+      <sub>HTML · CSS</sub>
+      <br/><br/>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>✅ <a href="https://github.com/raphaelbsouza/todolist-django-py">todolist-django-py</a></h3>
-      <p>Lista de tarefas completa construída com Django.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+    <td align="center" width="50%">
+      <br/>
+      <a href="https://github.com/raphaelbsouza/todolist-django-py"><b>todolist-django-py</b></a>
+      <p>Lista de tarefas feita com Django.</p>
+      <sub>Python · Django</sub>
+      <br/><br/>
     </td>
-    <td width="50%" valign="top">
-      <h3>🔌 <a href="https://github.com/raphaelbsouza/consumo-api-python">consumo-api-python</a></h3>
+    <td align="center" width="50%">
+      <br/>
+      <a href="https://github.com/raphaelbsouza/consumo-api-python"><b>consumo-api-python</b></a>
       <p>Consumo de API com Flask, Jsonify e Requests.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+      <sub>Python · Flask · Requests</sub>
+      <br/><br/>
     </td>
   </tr>
 </table>
+</div>
 
 <br/>
 
