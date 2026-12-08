@@ -1,5 +1,3 @@
-<h1 align="center">Olá, eu sou o Raphael Souza 👋</h1>
-
 <p align="center">
   <b>Desenvolvedor Full Stack</b> · Frontend · Backend · Bancos de Dados<br/>
   📍 Parnamirim / RN – Brasil
