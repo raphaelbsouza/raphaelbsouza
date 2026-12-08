@@ -1,76 +1,88 @@
+<!-- Banner -->
 <p align="center">
-  <b>Desenvolvedor Full Stack</b> · Frontend · Backend · Bancos de Dados<br/>
-  📍 Parnamirim / RN – Brasil
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6633cc,100:0A66C2&height=200&section=header&text=Raphael%20Souza&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack&descAlignY=60&descSize=18" alt="Raphael Souza"/>
 </p>
 
+<!-- Texto digitando -->
 <p align="center">
-  <a href="https://raphael.code9ti.com.br/" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-6633cc?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/raphaelbsouza/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:raphaelstc@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=520&lines=Frontend+%E2%80%A2+Backend+%E2%80%A2+Bancos+de+Dados;Python+%2B+Django+%F0%9F%90%8D;Transformando+ideias+em+c%C3%B3digo+%F0%9F%9A%80" alt="Typing SVG"/>
 </p>
-
----
-
-## 🚀 Sobre mim
-
-- 💻 Desenvolvo aplicações web de ponta a ponta, do layout ao banco de dados
-- 🐍 Gosto de construir APIs e sistemas com **Python** e **Django**
-- 🎨 No frontend, trabalho com **HTML, CSS, JavaScript** e **Bootstrap**
-- 🌱 Sempre aprendendo algo novo e buscando boas práticas
-- 📫 Fale comigo: **raphaelstc@gmail.com**
-
----
-
-## 🛠️ Tecnologias
-
-<p align="left">
-  <b>Frontend</b><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="Frontend" />
-</p>
-
-<p align="left">
-  <b>Backend</b><br/>
-  <img src="https://skillicons.dev/icons?i=python,django,flask" alt="Backend" />
-</p>
-
-<p align="left">
-  <b>Bancos de Dados</b><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="Bancos de Dados" />
-</p>
-
-<p align="left">
-  <b>Ferramentas</b><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Ferramentas" />
-</p>
-
----
-
-## 📂 Projetos em destaque
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [manual-executiva-torus](https://github.com/raphaelbsouza/manual-executiva-torus) | Manual feito em HTML, CSS e JavaScript | HTML · CSS · JS |
-| [Desafio--TeamSoft](https://github.com/raphaelbsouza/Desafio--TeamSoft) | Desafio técnico TeamSoft | HTML · CSS |
-| [todolist-django-py](https://github.com/raphaelbsouza/todolist-django-py) | Lista de tarefas com Django | Python · Django |
-| [consumo-api-python](https://github.com/raphaelbsouza/consumo-api-python) | Consumo de API com Flask, Jsonify e Requests | Python · Flask |
-
----
-
-## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=raphaelbsouza&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raphaelbsouza&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"/>
+  <a href="https://raphael.code9ti.com.br/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-6633cc?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/raphaelbsouza/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:raphaelstc@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <img src="https://komarev.com/ghpvc/?username=raphaelbsouza&style=for-the-badge&color=6633cc&label=VISITAS" alt="Visitas"/>
 </p>
 
----
+<br/>
+
+## 👨‍💻 Sobre mim
+
+```python
+class RaphaelSouza:
+    local     = "Parnamirim / RN – Brasil 🇧🇷"
+    funcao    = "Desenvolvedor Full Stack"
+    frontend  = ["HTML", "CSS", "JavaScript", "Bootstrap"]
+    backend   = ["Python", "Django", "Flask"]
+    bancos    = ["PostgreSQL", "MySQL"]
+    foco      = "Aplicações web completas, do layout ao banco de dados"
+    aprendendo = True
+```
+
+<br/>
+
+## 🛠️ Stack
 
 <p align="center">
-  <i>Obrigado pela visita! ⭐ Se curtir algum projeto, deixe uma estrela.</i>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,python,django,flask,postgres,mysql,git,github,vscode&perline=6&theme=dark" alt="Stack"/>
+</p>
+
+<br/>
+
+## 🚀 Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📘 <a href="https://github.com/raphaelbsouza/manual-executiva-torus">manual-executiva-torus</a></h3>
+      <p>Manual interativo feito em HTML, CSS e JavaScript.</p>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 <a href="https://github.com/raphaelbsouza/Desafio--TeamSoft">Desafio--TeamSoft</a></h3>
+      <p>Desafio técnico proposto pela TeamSoft.</p>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✅ <a href="https://github.com/raphaelbsouza/todolist-django-py">todolist-django-py</a></h3>
+      <p>Lista de tarefas completa construída com Django.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔌 <a href="https://github.com/raphaelbsouza/consumo-api-python">consumo-api-python</a></h3>
+      <p>Consumo de API com Flask, Jsonify e Requests.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 📈 Contribuições
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=raphaelbsouza&bg_color=0d1117&color=a78bfa&line=6633cc&point=ffffff&area=true&area_color=6633cc&hide_border=true&custom_title=Atividade%20recente" alt="Gráfico de contribuições"/>
+</p>
+
+<!-- Rodapé -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:6633cc&height=120&section=footer" alt="footer"/>
 </p>
