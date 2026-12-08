@@ -23,7 +23,6 @@
 class RaphaelSouza:
     local      = "Parnamirim / RN – Brasil 🇧🇷"
     cargo      = "Analista de TI"
-    empresa    = "TSMX – SGP (Sistema de Gerenciamento para Provedores)"
     integracoes = ["Gateways Bancários", "Telefonia", "TV",
                    "Multimídia", "Inteligência Artificial"]
     frontend   = ["HTML", "CSS", "JavaScript", "React", "Bootstrap"]
