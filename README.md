@@ -1,15 +1,15 @@
 <!-- Banner -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6633cc,100:0A66C2&height=200&section=header&text=Raphael%20Souza&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack&descAlignY=60&descSize=18" alt="Raphael Souza"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6633cc,100:0A66C2&height=200&section=header&text=Raphael%20Souza&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Analista%20de%20TI%20%E2%80%A2%20Integra%C3%A7%C3%B5es%20%E2%80%A2%20Full%20Stack&descAlignY=60&descSize=18" alt="Raphael Souza"/>
 </p>
 
 <!-- Texto digitando -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=520&lines=Frontend+%E2%80%A2+Backend+%E2%80%A2+Bancos+de+Dados;Python+%2B+Django+%F0%9F%90%8D;Transformando+ideias+em+c%C3%B3digo+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=520&lines=Analista+de+TI+%F0%9F%92%BC;Integra%C3%A7%C3%B5es+de+APIs+%F0%9F%94%8C;Python+%E2%80%A2+Django+%E2%80%A2+React;Transformando+ideias+em+c%C3%B3digo+%F0%9F%9A%80" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <a href="https://raphael.code9ti.com.br/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-6633cc?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://raphael.code9ti.com.br/" target="_blank"><img src="https://img.shields.io/badge/Portf%C3%B3lio-6633cc?style=for-the-badge" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/raphaelbsouza/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:raphaelstc@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <img src="https://komarev.com/ghpvc/?username=raphaelbsouza&style=for-the-badge&color=6633cc&label=VISITAS" alt="Visitas"/>
@@ -21,21 +21,29 @@
 
 ```python
 class RaphaelSouza:
-    local     = "Parnamirim / RN – Brasil 🇧🇷"
-    funcao    = "Desenvolvedor Full Stack"
-    frontend  = ["HTML", "CSS", "JavaScript", "Bootstrap"]
-    backend   = ["Python", "Django", "Flask"]
-    bancos    = ["PostgreSQL", "MySQL"]
-    foco      = "Aplicações web completas, do layout ao banco de dados"
+    local      = "Parnamirim / RN – Brasil 🇧🇷"
+    cargo      = "Analista de TI"
+    empresa    = "TSMX – SGP (Sistema de Gerenciamento para Provedores)"
+    integracoes = ["Gateways Bancários", "Telefonia", "TV",
+                   "Multimídia", "Inteligência Artificial"]
+    frontend   = ["HTML", "CSS", "JavaScript", "React", "Bootstrap"]
+    backend    = ["Python", "Django", "Flask"]
+    bancos     = ["PostgreSQL", "MySQL", "SQL Server"]
+    devops     = ["Docker", "Linux", "Git"]
     aprendendo = True
 ```
+
+- 💼 Atualmente sou **Analista de TI**, atuando com integrações de APIs de diversos tipos: **gateways bancários, telefonia, TV, multimídia e IA**
+- 🐍 Escrevo **scripts em Python** para consulta e manipulação de dados
+- 🔍 Analiso logs, reproduzo cenários de clientes e reporto falhas ao time de desenvolvimento
+- 📝 Crio e mantenho documentações técnicas de funcionalidades e integrações
 
 <br/>
 
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,python,django,flask,postgres,mysql,git,github,vscode&perline=6&theme=dark" alt="Stack"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,python,django,flask,postgres,mysql,docker,linux,git,github,postman,vscode&perline=8&theme=dark" alt="Stack"/>
 </p>
 
 <br/>
